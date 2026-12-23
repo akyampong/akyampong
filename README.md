@@ -1,4 +1,4 @@
-![Andrew Akyampong — Design-minded. Engineering-led.](https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:2563eb&text=Andrew%20Akyampong&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Design-minded.%20Engineering-led.&descSize=18&descAlignY=60)
+![Abstract geometric illustration](profile-cover.png)
 
 # Building thoughtful digital products
 
